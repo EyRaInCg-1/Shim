@@ -1,0 +1,187 @@
+(footprint "39-30-?02?"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "5380a5b5-ac07-4834-b2f2-58f8481bced8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5c7717a0-cbd1-47de-92fc-48272bf7fcc6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56bef627-5fa5-4ccf-8621-cc93e2b53ddc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a7a438ce-957f-43fb-bf6e-fd154965c838")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -2.809 1.044)
+		(end -2.809 13.844)
+		(stroke
+			(width 0.203)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fa4eac2d-c41a-43a3-ad69-52868733896b")
+	)
+	(fp_line
+		(start -2.809 13.844)
+		(end 2.809 13.844)
+		(stroke
+			(width 0.203)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "45d65d4f-8ee3-4e6a-8476-20da8c076fbe")
+	)
+	(fp_line
+		(start -1.709 1.044)
+		(end -2.809 1.044)
+		(stroke
+			(width 0.203)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1e23b98e-7b16-4152-aac4-da2f353fd212")
+	)
+	(fp_line
+		(start 2.809 1.244)
+		(end 1.709 1.244)
+		(stroke
+			(width 0.203)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cf52c9de-d79a-4d3b-9cfb-fc495dc5795d")
+	)
+	(fp_line
+		(start 2.809 13.844)
+		(end 2.809 1.244)
+		(stroke
+			(width 0.203)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bbfbad8b-bcfa-497c-b155-15f5041b7f90")
+	)
+	(fp_poly
+		(pts
+			(xy -1.25 12.244) (xy 1.25 12.244) (xy 1.25 13.744) (xy -1.25 13.744)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "651f0852-157f-400b-b0ac-e235a550ed54")
+	)
+	(fp_poly
+		(pts
+			(xy 1.495376 7.182311) (xy 1.458555 6.949832) (xy 1.385819 6.725975) (xy 1.27896 6.516252) (xy 1.140609 6.325828)
+			(xy 0.974172 6.159391) (xy 0.783748 6.02104) (xy 0.574025 5.914181) (xy 0.350168 5.841445) (xy 0.117689 5.804624)
+			(xy -0.117689 5.804624) (xy -0.350168 5.841445) (xy -0.574025 5.914181) (xy -0.783748 6.02104) (xy -0.974172 6.159391)
+			(xy -1.140609 6.325828) (xy -1.27896 6.516252) (xy -1.385819 6.725975) (xy -1.458555 6.949832) (xy -1.495376 7.182311)
+			(xy -1.495376 7.417689) (xy -1.458555 7.650168) (xy -1.385819 7.874025) (xy -1.27896 8.083748) (xy -1.140609 8.274172)
+			(xy -0.974172 8.440609) (xy -0.783748 8.57896) (xy -0.574025 8.685819) (xy -0.350168 8.758555) (xy -0.117689 8.795376)
+			(xy 0.117689 8.795376) (xy 0.350168 8.758555) (xy 0.574025 8.685819) (xy 0.783748 8.57896) (xy 0.974172 8.440609)
+			(xy 1.140609 8.274172) (xy 1.27896 8.083748) (xy 1.385819 7.874025) (xy 1.458555 7.650168) (xy 1.495376 7.417689)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Edge.Cuts")
+		(uuid "07ccd30f-ee21-465e-bbea-5e115030f29c")
+	)
+	(fp_rect
+		(start -1.745376 -7.032)
+		(end 1.745376 9.045376)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3e4f248e-d962-43d2-b238-6f4dda0ba7a0")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8de08220-7e8e-4bb3-bee7-82ea56f3ce4f")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0 90)
+		(size 2.54 2.54)
+		(drill 1.4225)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7ac6f9c3-b0a4-4d61-9e77-21151dbcdba7")
+	)
+	(pad "2" thru_hole custom
+		(at 0 -5.512 90)
+		(size 0.000001 0.000001)
+		(drill 1.4225)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.635 -1.27) (xy 0.635 -1.27) (xy 1.27 -0.635) (xy 1.27 0.635) (xy 0.635 1.27) (xy -0.635 1.27)
+					(xy -1.27 0.635) (xy -1.27 -0.635)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "5e801601-ec5d-4531-b9c6-a24f6b866cfa")
+	)
+	(embedded_fonts no)
+)

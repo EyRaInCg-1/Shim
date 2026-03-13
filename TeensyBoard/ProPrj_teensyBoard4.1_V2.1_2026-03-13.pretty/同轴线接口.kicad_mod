@@ -1,0 +1,102 @@
+(footprint "同轴线接口"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "6bc818d9-2a14-407d-9a2b-20e25340f4a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "be5ab715-652a-4df2-af5d-054ad3a440ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1cca6e4-67b1-42d4-86ad-2f353466c110")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "99933a0e-e85f-4fa3-ac90-b3523eb1b5e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -5 -6.658)
+		(end 5 3.102)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ed9f3f21-b2f6-4bf3-9ef5-1170e2deef68")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "421dc922-7636-4a9b-97e8-86555cf4bab8")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 -5.898)
+		(size 1.02 1.02)
+		(drill 0.92)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "7e53c058-1c64-475f-87aa-39358b790708")
+	)
+	(pad "2" thru_hole circle
+		(at -3.8 1.902)
+		(size 1.9 1.9)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "032a20e5-ccb5-4ca9-98a3-46d19ed78cd4")
+	)
+	(pad "3" thru_hole circle
+		(at 3.8 1.902)
+		(size 1.9 1.9)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "a7c0a213-5b05-47b2-9032-569f1f4d56f5")
+	)
+	(embedded_fonts no)
+)
